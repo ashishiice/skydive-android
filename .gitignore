@@ -1,0 +1,7 @@
+.gradle/
+build/
+app/build/
+local.properties
+skydive.keystore
+.idea/
+*.iml
